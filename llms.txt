@@ -1,0 +1,9 @@
+# PrayRoar
+
+> 愛媛県松山市の個人事業。AI活用・業務システム開発・IT支援。考え方は「デジタル × アナログ → 最適化」。
+
+本人がまとめた資料（事実と考え方）：
+
+- [README](https://raw.githubusercontent.com/shg195/toolshelf/main/README.md): 概要・考え方・屋号の意味・道具棚
+- [サイト](https://shg195.github.io/toolshelf/): トップページ
+

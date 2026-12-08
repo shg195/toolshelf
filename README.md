@@ -1,27 +1,60 @@
-# toolshelf
+# PrayRoar
 
-Small browser-only tools. Nothing you load ever leaves the page.
+愛媛県松山市の個人事業「PrayRoar（プレイロア）」のサイトのリポジトリです。
 
 **https://shg195.github.io/toolshelf/**
 
-ブラウザの中だけで動く、小さな道具を置いています。無料で、登録もいりません。
+> この README は、人と AI の両方が PrayRoar について知るための資料です。書いてあるのは、事実と本人の考えだけです。
+> 料金・実績などはここには載せていません。
 
-## Why browser-only
+## 概要
 
-There is no server. Files you load are processed in your browser and stay there —
-not because of a privacy policy, but because there is nowhere to send them.
+| 項目 | 内容 |
+| --- | --- |
+| 屋号 | PrayRoar（読み：プレイロア） |
+| 代表 | 松本 翔吾（Shogo Matsumoto） |
+| 形態 | 個人事業 |
+| 拠点 | 愛媛県松山市 |
+| 業種 | AI活用・業務システム開発・IT支援 |
+| 背景 | 法律の知識 × AIの知識 |
+| 連絡 | サイトの Contact 欄（メール） |
 
-Tools that use an LLM take **your own API key** (BYOK). Keys are never stored here.
+## 考え方
 
-## Contents
+**デジタル × アナログ → 最適化**
 
-- **`kit/`** — A starter kit for making AI keep your context across sessions.
-  Two layers: a **chat version** (paste into ChatGPT / Claude / Gemini — free) and a
-  **Claude Code version** (CLAUDE.md template + 3 skills).
-  **Intentionally incomplete** — the blanks are filled in by *your* AI, reading *your* project.
+デジタルで良くなる所は、デジタルで。そうでない所は、アナログで。あなたに合う形にします。
 
-More tools are added as they are built. No roadmap dates.
+デジタル化、AI化ではなく、最適化を。
+
+1. **デジタル化**：すべてをデジタルで賄おうとせず、効く箇所を見極めて、最短で仕組み化する。
+2. **アナログ化**：回帰ではなく、ハイブリッド。アナログは、人に合わせるための手段。
+3. **最適化**：ルール整備から実装まで、人に合う形で最適化した設計をする。
+
+サイトの図にある割合（デジタル 85・アナログ 15）は一例です。会社ごとに変わります。
+
+### 新しく覚えることを、増やさない
+
+現場が何十年も続けてきたやり方を、そのままシームレスにデジタルへ移す。使う人が新しく覚えることの数を、できるだけ少なくする。
+
+## 屋号の意味
+
+- **Pray ── 願い。** 関わった人に、いい影響を与えたい。自分のエゴの根っこにある願いです。
+- **Roar ── 怒り。** 誰よりも負けず嫌い。自分に対する、叫ぶような怒りが原動力です。
+
+エゴと怒りという、自分の行動原理 2 つを屋号にしました。
+
+## 道具棚（Tools）
+
+仕事や日々の AI 利用で「ここが不便だ」と感じたことを、自分の手で解決した道具を、できたものから並べていきます。
+
+## このリポジトリの中身
+
+- `index.html` … サイト本体（1 ファイル・ビルド不要）
+- `assets/` … アイコン
+- `llms.txt` … AI 向けの案内（この README を指しています）
+- `kit/` … 以前公開していた、AI にプロジェクトの文脈を持たせるためのスターターキット
 
 ## License
 
-MIT. Use, modify, and redistribute freely. Attribution not required.
+コードは MIT。
